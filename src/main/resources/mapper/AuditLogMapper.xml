@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yingxi.auth.mapper.AuditLogMapper">
+
+    <resultMap id="BaseResultMap" type="com.yingxi.auth.domain.AuditLog">
+            <id property="id" column="id" />
+            <result property="authId" column="auth_id" />
+            <result property="actionType" column="action_type" />
+            <result property="actionDetail" column="action_detail" />
+            <result property="resourceType" column="resource_type" />
+            <result property="resourceId" column="resource_id" />
+            <result property="clientId" column="client_id" />
+            <result property="clientIp" column="client_ip" />
+            <result property="userAgent" column="user_agent" />
+            <result property="success" column="success" />
+            <result property="errorCode" column="error_code" />
+            <result property="errorMessage" column="error_message" />
+            <result property="gmtCreate" column="gmt_create" />
+            <result property="gmtModified" column="gmt_modified" />
+            <result property="isDelete" column="is_delete" />
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,auth_id,action_type,action_detail,resource_type,resource_id,
+        client_id,client_ip,user_agent,success,error_code,
+        error_message,gmt_create,gmt_modified,is_delete
+    </sql>
+</mapper>
